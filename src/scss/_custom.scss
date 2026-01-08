@@ -3,6 +3,7 @@
 $rojo: #f34f51;
 $verde: #0098AE;
 $oscuro: #212121;
+$gris: #b5b5b5;
 
 // Asignamos la paleta de colores a Bootstrap
 $primary: $rojo;
@@ -13,9 +14,15 @@ $dark: $oscuro;
 $display-font-weight: 900;
 $headings-font-weight: 700;
 
+// nav-link
+
+$nav-link-padding-x: 0;
+$nav-link-color:$gris;
+$nav-link-hover-color:darken($gris, 10%);
+
 // Cards
 $card-border-color: transparent;
 
 // importar Bootstrap
-@import '../../node_modules/bootstrap/scss/bootstrap.scss'
+@import '../../node_modules/bootstrap/scss/bootstrap.scss';
 
