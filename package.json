@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "sass": "sass --watch src/scss:build/css"
+    "sass": "sass --watch src/scss:build/css",
+    "build:sass": "purgecss --css build/css/app.css --content index.html --output build/css/meeti.css"
   },
   "author": "Joel Castellanos",
   "license": "ISC",
