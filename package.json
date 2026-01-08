@@ -1,0 +1,16 @@
+{
+  "name": "03_meeti",
+  "version": "1.0.0",
+  "description": "Aprendiendo Bootstrap 5 y SASS",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sass": "sass --watch src/scss:build/css"
+  },
+  "author": "Joel Castellanos",
+  "license": "ISC",
+  "devDependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.97.2"
+  }
+}
