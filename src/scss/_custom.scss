@@ -1,6 +1,16 @@
 // rescribir variables de bootstrap
+// Creamos las variables que utilizaremos en el proyecto
 $rojo: #f34f51;
+$verde: #0098AE;
+$oscuro: #212121;
 
+// Asignamos la paleta de colores a Bootstrap
+$primary: $rojo;
+$secondary: $verde;
+$dark: $oscuro;
+
+// Tipografía
+$display-font-weight: 900;
 
 // importar Bootstrap
 @import '../../node_modules/bootstrap/scss/bootstrap.scss'
